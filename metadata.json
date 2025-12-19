@@ -1,0 +1,7 @@
+{
+  "name": "TruthVector",
+  "description": "Comprehensive AI visibility auditing and tracking tool for businesses using Google Gemini Search Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
